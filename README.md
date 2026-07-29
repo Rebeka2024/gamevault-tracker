@@ -30,5 +30,5 @@ This project was created to practice front-end development concepts including us
 
 - Visual Studio Code
 - GitHub
-- Browser Developer Tools
+
 
