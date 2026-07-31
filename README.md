@@ -1,4 +1,4 @@
-# 🎮 GameVault Tracker
+# 🎮 Game Vault Tracker
 
 A web-based gaming collection tracker built with HTML, CSS, and JavaScript. GameVault allows users to organize their game library, add new games, and track their completion progress through an interactive interface.
 
