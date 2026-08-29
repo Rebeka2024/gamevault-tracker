@@ -1,34 +1,35 @@
-# 🎮 Game Vault Tracker
+# 🎮 GameVault Tracker
 
-A web-based gaming collection tracker built with HTML, CSS, and JavaScript. GameVault allows users to organize their game library, add new games, and track their completion progress through an interactive interface.
+A simple web app for organizing a game collection and tracking game progress.
 
-This project was created to practice front-end development concepts including user interaction, dynamic content updates, and JavaScript functionality.
+## What It Does
 
----
+- Adds games to a collection
+- Selects a genre for each game
+- Displays games as individual cards
+- Tracks whether a game is being played or completed
+- Works on desktop and mobile screens
 
-## 🚀 Features
+## Built With
 
-- 🎮 View a personal game collection
-- ➕ Add new games to the library
-- 🗂️ Categorize games by genre
-- ✅ Track game completion status
-- 🔄 Update game progress dynamically
-- 📱 Responsive design for different screen sizes
-- 🎨 Custom gaming-inspired user interface
+HTML · CSS · JavaScript
 
----
+## Example
 
-## 🛠️ Technologies Used
+```text
+GameVault
 
-### Front-End
+Add A Game
 
-- HTML5
-- CSS3
-- JavaScript
+Game Name: Elden Ring
+Genre: RPG
 
-### Development Tools
+My Collection
 
-- Visual Studio Code
-- GitHub
+Elden Ring
+Genre: RPG
+🎮 Playing
 
-
+Madden NFL
+Genre: Sports
+✅ Completed
